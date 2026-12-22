@@ -1,0 +1,403 @@
+{
+ "note": "Crops for scripts/process-photos.mjs. Masters live outside git in masters/seafood-sixfathom (see PHOTOS.md). Every photo here was generated with AI on the owner's Higgsfield account; a real restaurant replaces them with its own.",
+ "photos": [
+  {
+   "name": "surface",
+   "master": "generated/hero",
+   "ratio": "16:9",
+   "width": 2560,
+   "position": "centre",
+   "widths": [
+    960,
+    1280,
+    1600,
+    2000,
+    2560
+   ],
+   "avif": true,
+   "alt": "Oysters on the half shell with lemon on a floating heap of crushed ice, seen half above and half below the surface of clear green water"
+  },
+  {
+   "name": "surface-tall",
+   "master": "generated/hero-tall",
+   "ratio": "9:16",
+   "width": 1440,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200,
+    1440
+   ],
+   "avif": true,
+   "alt": "Oysters on the half shell with lemon on a floating heap of crushed ice, seen half above and half below the surface of clear green water"
+  },
+  {
+   "name": "share",
+   "master": "generated/hero",
+   "ratio": "40:21",
+   "width": 1200,
+   "position": "centre",
+   "widths": [],
+   "alt": "Oysters on the half shell on ice, half above and half below the surface of clear green water"
+  },
+  {
+   "name": "oysters",
+   "master": "generated/oysters",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Six oysters on the half shell on crushed ice, with lemon and shallot mignonette"
+  },
+  {
+   "name": "littlenecks",
+   "master": "generated/littlenecks",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Eight littleneck clams on the half shell on crushed ice with lemon"
+  },
+  {
+   "name": "shrimp-cocktail",
+   "master": "generated/shrimp-cocktail",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Six poached shrimp around a cup of cocktail sauce on crushed ice"
+  },
+  {
+   "name": "tide-line",
+   "master": "generated/tide-line",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A platter on ice: a dozen oysters, six littlenecks and six shrimp with two sauces"
+  },
+  {
+   "name": "chowder",
+   "master": "generated/chowder",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A wide bowl of clam chowder with potatoes, salt pork, chives and oyster crackers"
+  },
+  {
+   "name": "lobster-stew",
+   "master": "generated/lobster-stew",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A bowl of lobster stew with claw meat and paprika butter"
+  },
+  {
+   "name": "steamers",
+   "master": "generated/steamers",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A bowl of steamed soft-shell clams with broth and melted butter"
+  },
+  {
+   "name": "lobster-roll",
+   "master": "generated/lobster-roll",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A lobster roll on a butter-toasted split-top bun with a cup of melted butter"
+  },
+  {
+   "name": "crab-roll",
+   "master": "generated/crab-roll",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A crab roll with chives and lemon on a toasted split-top bun"
+  },
+  {
+   "name": "shrimp-roll",
+   "master": "generated/shrimp-roll",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A shrimp roll with celery and dill on a toasted split-top bun"
+  },
+  {
+   "name": "haddock-sandwich",
+   "master": "generated/haddock-sandwich",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A fried haddock sandwich with coleslaw, pickles and tartar sauce"
+  },
+  {
+   "name": "haddock-chips",
+   "master": "generated/haddock-chips",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Three fried haddock fillets, one broken open, on fries with tartar sauce and charred lemon"
+  },
+  {
+   "name": "belly-clams",
+   "master": "generated/belly-clams",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Fried whole-belly clams with tartar sauce and lemon"
+  },
+  {
+   "name": "scallops",
+   "master": "generated/scallops",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "Nine fried sea scallops, one cut in half, with lemon"
+  },
+  {
+   "name": "platter",
+   "master": "generated/platter",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Fried haddock, clams, scallops and shrimp with fries and two sauces"
+  },
+  {
+   "name": "lobster",
+   "master": "generated/lobster",
+   "ratio": "16:9",
+   "width": 2560,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000,
+    2560
+   ],
+   "avif": true,
+   "alt": "A whole steamed lobster, bright red, in a shaft of cold light"
+  },
+  {
+   "name": "halibut",
+   "master": "generated/halibut",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A thick piece of grilled halibut with brown butter and capers"
+  },
+  {
+   "name": "swordfish",
+   "master": "generated/swordfish",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A grilled swordfish steak with green herb sauce and charred lemon"
+  },
+  {
+   "name": "sides",
+   "master": "generated/corn",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "Corn on the cob with butter, new potatoes with dill and a wedge of cornbread"
+  },
+  {
+   "name": "pie",
+   "master": "generated/pie",
+   "ratio": "3:2",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "A slice of blueberry pie with dark juice running out"
+  },
+  {
+   "name": "lemonade",
+   "master": "generated/lemonade",
+   "ratio": "1:1",
+   "width": 1400,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1200
+   ],
+   "avif": true,
+   "alt": "A tall glass of blueberry lemonade over ice"
+  },
+  {
+   "name": "room",
+   "master": "generated/room",
+   "ratio": "16:9",
+   "width": 2000,
+   "position": "centre",
+   "widths": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+   ],
+   "avif": true,
+   "alt": "The room at dusk: a long zinc raw bar on ice under small lamps, stools, and dark harbour water in the windows"
+  },
+  {
+   "name": "lead",
+   "master": "generated/lead",
+   "ratio": "4:5",
+   "width": 1280,
+   "position": "centre",
+   "widths": [
+    480,
+    720,
+    960,
+    1280
+   ],
+   "avif": true,
+   "alt": "An old sounding lead hanging on a tarred line in clear green water"
+  }
+ ]
+}

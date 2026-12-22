@@ -1,0 +1,167 @@
+{
+  "photos/surface.jpg": [
+    960,
+    1280,
+    1600,
+    2000,
+    2560
+  ],
+  "photos/surface-tall.jpg": [
+    480,
+    720,
+    960,
+    1200,
+    1440
+  ],
+  "photos/share.jpg": [],
+  "photos/oysters.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/littlenecks.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/shrimp-cocktail.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/tide-line.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/chowder.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/lobster-stew.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/steamers.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/lobster-roll.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/crab-roll.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/shrimp-roll.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/haddock-sandwich.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/haddock-chips.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/belly-clams.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/scallops.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/platter.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/lobster.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000,
+    2560
+  ],
+  "photos/halibut.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/swordfish.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/sides.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/pie.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/lemonade.jpg": [
+    480,
+    720,
+    960,
+    1200
+  ],
+  "photos/room.jpg": [
+    640,
+    960,
+    1280,
+    1600,
+    2000
+  ],
+  "photos/lead.jpg": [
+    480,
+    720,
+    960,
+    1280
+  ]
+}

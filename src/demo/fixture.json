@@ -1,0 +1,2358 @@
+{
+  "format": "restaurant-engine-demo-fixture@1",
+  "source": "Snapshot of restaurant_admin_get_menu / _get_settings / _get_configuration from a local engine database configured by scripts/snapshot-fixture.mjs (fictional data).",
+  "menu": {
+    "locale": "en-US",
+    "currency": "USD",
+    "exponent": 2,
+    "revision": 1,
+    "timeZone": "America/New_York",
+    "allergens": [
+      {
+        "code": "gluten",
+        "label": "Cereals containing gluten",
+        "usedBy": 18,
+        "builtin": true
+      },
+      {
+        "code": "crustaceans",
+        "label": "Crustaceans",
+        "usedBy": 15,
+        "builtin": true
+      },
+      {
+        "code": "eggs",
+        "label": "Eggs",
+        "usedBy": 19,
+        "builtin": true
+      },
+      {
+        "code": "fish",
+        "label": "Fish",
+        "usedBy": 17,
+        "builtin": true
+      },
+      {
+        "code": "peanuts",
+        "label": "Peanuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "soybeans",
+        "label": "Soybeans",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "milk",
+        "label": "Milk",
+        "usedBy": 20,
+        "builtin": true
+      },
+      {
+        "code": "nuts",
+        "label": "Tree nuts",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "celery",
+        "label": "Celery",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "mustard",
+        "label": "Mustard",
+        "usedBy": 16,
+        "builtin": true
+      },
+      {
+        "code": "sesame",
+        "label": "Sesame",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "sulphites",
+        "label": "Sulphur dioxide and sulphites",
+        "usedBy": 10,
+        "builtin": true
+      },
+      {
+        "code": "lupin",
+        "label": "Lupin",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "molluscs",
+        "label": "Molluscs",
+        "usedBy": 17,
+        "builtin": true
+      }
+    ],
+    "categories": [
+      {
+        "id": "f2dfb3cc-caf1-496a-bfd9-f2cafdf05c5e",
+        "name": "Raw bar",
+        "items": [
+          {
+            "id": "6fe5e71f-585d-4e6a-8130-a8aca10e0906",
+            "name": "Oysters",
+            "image": "photos/oysters.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "389a26bc-ae6d-4ef9-9ee1-7879a400cc7e",
+              "e5df5479-6520-41cc-b3a8-ba48e17e09bd"
+            ],
+            "variants": [
+              {
+                "id": "67c71bf8-1710-4fec-b5ed-443869571863",
+                "name": "Half dozen",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "66e45e89-35db-4353-878c-57849d7ff890",
+                "name": "Dozen",
+                "price": 3900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.741Z",
+            "categoryId": "f2dfb3cc-caf1-496a-bfd9-f2cafdf05c5e",
+            "description": "On the half shell: cold, briny, a little sweet. Served raw.*",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ef4195bb-7c72-4bf1-b8c1-570a2a4acfd9",
+            "name": "Littleneck clams",
+            "image": "photos/littlenecks.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "389a26bc-ae6d-4ef9-9ee1-7879a400cc7e",
+              "e5df5479-6520-41cc-b3a8-ba48e17e09bd"
+            ],
+            "variants": [
+              {
+                "id": "ecde49cf-390d-4985-ac4f-81d13bd0e7a8",
+                "name": "Half dozen",
+                "price": 1300,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9b3cbc10-28e7-45ea-8c12-56fe2f88ba07",
+                "name": "Dozen",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.754Z",
+            "categoryId": "f2dfb3cc-caf1-496a-bfd9-f2cafdf05c5e",
+            "description": "Small hard-shell clams, firm and salty. Served raw.*",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0e9158a7-182d-496e-88c0-c2567c6e0d81",
+            "name": "Shrimp cocktail",
+            "image": "photos/shrimp-cocktail.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "58a14066-4733-4844-986c-2b552e1d609c",
+                "name": "Six",
+                "price": 1600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "7ee9573d-b0ec-4ed1-b75c-9196d90eca36",
+                "name": "Twelve",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.760Z",
+            "categoryId": "f2dfb3cc-caf1-496a-bfd9-f2cafdf05c5e",
+            "description": "Poached in the shell with bay and lemon, then chilled. Cocktail sauce with real horseradish.",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d647737e-ec9c-4449-bae1-084ed33ad33b",
+            "name": "The tide line",
+            "image": "photos/tide-line.jpg",
+            "price": 7400,
+            "visible": true,
+            "groupIds": [
+              "e5df5479-6520-41cc-b3a8-ba48e17e09bd",
+              "d1feb066-afcd-471e-857d-ab8a8de2ae71"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.767Z",
+            "categoryId": "f2dfb3cc-caf1-496a-bfd9-f2cafdf05c5e",
+            "description": "A dozen oysters, six littlenecks and six shrimp on ice, for two or three. The shellfish is raw.*",
+            "dietaryTags": [
+              "gluten_free"
+            ],
+            "maxQuantity": 4,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.711Z",
+        "description": "Opened when you order, packed on ice with lemon."
+      },
+      {
+        "id": "d72d86d7-eeb3-441d-847d-2ee7b449d5a8",
+        "name": "Chowder",
+        "items": [
+          {
+            "id": "43cd0161-6dae-415a-b94a-1e77f4041c92",
+            "name": "Clam chowder",
+            "image": "photos/chowder.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "3f59fd27-ef18-443e-a889-6de2fafef0ab"
+            ],
+            "variants": [
+              {
+                "id": "f4079b10-dbaa-4d42-b663-e8a98d35697c",
+                "name": "Cup",
+                "price": 800,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8636585f-b255-4f58-90d1-8ef30c1e1a9b",
+                "name": "Bowl",
+                "price": 1200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ad39bd10-ae08-49c8-a22e-1b283449935e",
+                "name": "Quart",
+                "price": 2600,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.773Z",
+            "categoryId": "d72d86d7-eeb3-441d-847d-2ee7b449d5a8",
+            "description": "Clams, potatoes, salt pork and cream. Thick enough to notice, thin enough to be soup.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8d69a434-dd81-4e0a-9d4d-178bce89bfe8",
+            "name": "Lobster stew",
+            "image": "photos/lobster-stew.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "3f59fd27-ef18-443e-a889-6de2fafef0ab"
+            ],
+            "variants": [
+              {
+                "id": "137979b7-a51a-4350-815d-5a622334d680",
+                "name": "Cup",
+                "price": 1400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "9f827f12-ae08-4299-94f5-5ec74c981fc4",
+                "name": "Bowl",
+                "price": 2200,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.778Z",
+            "categoryId": "d72d86d7-eeb3-441d-847d-2ee7b449d5a8",
+            "description": "Claw and knuckle in its own stock, cream and paprika butter.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "d551ec9d-13b1-4747-8256-25ab23f7957e",
+            "name": "Steamers",
+            "image": "photos/steamers.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "3f59fd27-ef18-443e-a889-6de2fafef0ab"
+            ],
+            "variants": [
+              {
+                "id": "29696f68-671d-4dc6-9214-bcb6640e63e9",
+                "name": "One pound",
+                "price": 2200,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "ab82b2a8-f7d3-44d5-bf42-2b15a4b6c5aa",
+                "name": "Two pounds",
+                "price": 3900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.784Z",
+            "categoryId": "d72d86d7-eeb3-441d-847d-2ee7b449d5a8",
+            "description": "Soft-shell clams with their broth for rinsing and butter for dipping.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.716Z",
+        "description": "Made each morning. Quarts leave cold, to warm at home."
+      },
+      {
+        "id": "e9b6ee2e-f05b-44fd-a8be-62a51cae59cd",
+        "name": "Rolls",
+        "items": [
+          {
+            "id": "03439f15-b2d2-4a2e-908a-9f2f22a29ab1",
+            "name": "Lobster roll",
+            "image": "photos/lobster-roll.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "104bddf5-5481-4490-a7af-c778c4404817",
+              "23d9e4c3-b93f-4f56-9da6-153d22c5917a",
+              "90c58f95-cb99-40e7-b951-269101af51c6"
+            ],
+            "variants": [
+              {
+                "id": "bbba67e3-a56b-409b-be5e-10f4d1578295",
+                "name": "Quarter pound",
+                "price": 2900,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "93b2e84a-4c34-4140-b071-70e67cf5e66a",
+                "name": "Half pound",
+                "price": 4700,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.789Z",
+            "categoryId": "e9b6ee2e-f05b-44fd-a8be-62a51cae59cd",
+            "description": "Claw, knuckle and tail, picked by hand. Nothing in it but lobster and what you choose below.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "4ccfc394-d4f3-4ce9-8f71-ad85afee662c",
+            "name": "Crab roll",
+            "image": "photos/crab-roll.jpg",
+            "price": 2600,
+            "visible": true,
+            "groupIds": [
+              "104bddf5-5481-4490-a7af-c778c4404817",
+              "23d9e4c3-b93f-4f56-9da6-153d22c5917a",
+              "90c58f95-cb99-40e7-b951-269101af51c6"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.794Z",
+            "categoryId": "e9b6ee2e-f05b-44fd-a8be-62a51cae59cd",
+            "description": "Sweet picked crab with lemon and chives.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "ab89baf5-8812-435b-b43b-7739b3788bb6",
+            "name": "Shrimp roll",
+            "image": "photos/shrimp-roll.jpg",
+            "price": 2100,
+            "visible": true,
+            "groupIds": [
+              "23d9e4c3-b93f-4f56-9da6-153d22c5917a",
+              "90c58f95-cb99-40e7-b951-269101af51c6"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.800Z",
+            "categoryId": "e9b6ee2e-f05b-44fd-a8be-62a51cae59cd",
+            "description": "Chilled shrimp, celery, dill and a little mayo.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "57fde424-48ae-49ad-8ee5-ec7d540bd1ed",
+            "name": "Haddock sandwich",
+            "image": "photos/haddock-sandwich.jpg",
+            "price": 1800,
+            "visible": true,
+            "groupIds": [
+              "90c58f95-cb99-40e7-b951-269101af51c6"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "celery",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.805Z",
+            "categoryId": "e9b6ee2e-f05b-44fd-a8be-62a51cae59cd",
+            "description": "One big fried fillet, coleslaw, pickles and tartar sauce on a soft roll.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.720Z",
+        "description": "On a split-top bun, toasted in butter on both sides."
+      },
+      {
+        "id": "92ea1467-254f-46f5-a883-acbfd71a1ccf",
+        "name": "Fryer",
+        "items": [
+          {
+            "id": "d8698c25-0adf-48e9-9758-45e02aa2b1ee",
+            "name": "Haddock & chips",
+            "image": "photos/haddock-chips.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ab7cc702-9d2a-4237-aefc-8aabbec2b044",
+              "5117babe-1caf-448b-a64e-5e9e4ef49f7c"
+            ],
+            "variants": [
+              {
+                "id": "dc657ea5-6600-42e7-9297-0933e4a4f802",
+                "name": "Two pieces",
+                "price": 2100,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "b8e60709-da41-46ff-82fa-e9ce4a9d05e8",
+                "name": "Three pieces",
+                "price": 2700,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.810Z",
+            "categoryId": "92ea1467-254f-46f5-a883-acbfd71a1ccf",
+            "description": "Thick white fillets, cut to order.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "8aba0658-89a4-4fb0-87bf-463826b1551c",
+            "name": "Whole-belly clams",
+            "image": "photos/belly-clams.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "ab7cc702-9d2a-4237-aefc-8aabbec2b044",
+              "5117babe-1caf-448b-a64e-5e9e4ef49f7c"
+            ],
+            "variants": [
+              {
+                "id": "2e51bc32-fd10-488d-99ac-2fed417f0b68",
+                "name": "Half pint",
+                "price": 2400,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "133dd9ab-2d2b-477d-be7f-ed5d0af2eadf",
+                "name": "Pint",
+                "price": 3900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.815Z",
+            "categoryId": "92ea1467-254f-46f5-a883-acbfd71a1ccf",
+            "description": "The whole clam, belly and all. Crisp outside, soft in the middle.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "47c85ecc-49b0-40c6-af16-3925992f931e",
+            "name": "Sea scallops",
+            "image": "photos/scallops.jpg",
+            "price": 2900,
+            "visible": true,
+            "groupIds": [
+              "ab7cc702-9d2a-4237-aefc-8aabbec2b044",
+              "5117babe-1caf-448b-a64e-5e9e4ef49f7c"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.820Z",
+            "categoryId": "92ea1467-254f-46f5-a883-acbfd71a1ccf",
+            "description": "Big dry scallops, fried just until they set.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "e064bbf1-1c92-46d3-bebc-21555427c619",
+            "name": "Fisherman’s platter",
+            "image": "photos/platter.jpg",
+            "price": 4400,
+            "visible": true,
+            "groupIds": [
+              "ab7cc702-9d2a-4237-aefc-8aabbec2b044",
+              "5117babe-1caf-448b-a64e-5e9e4ef49f7c"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.826Z",
+            "categoryId": "92ea1467-254f-46f5-a883-acbfd71a1ccf",
+            "description": "Haddock, clams, scallops and shrimp in one basket. It feeds two, or one after a long day.",
+            "dietaryTags": [],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.724Z",
+        "description": "Dipped in buttermilk, rolled in cracker crumb, fried when you order."
+      },
+      {
+        "id": "7b579e3f-ed8d-472e-8aa8-c3d343801268",
+        "name": "Deep water",
+        "items": [
+          {
+            "id": "e7d31d79-ee4a-4bc2-934a-69073d6e4750",
+            "name": "Whole lobster",
+            "image": "photos/lobster.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "1f424b01-12a8-4e21-86e7-060b29201af7",
+              "0f9078e2-0fe7-4334-920a-9d1097e99463",
+              "1f968305-d5db-46ff-9a53-462b4d47437f"
+            ],
+            "variants": [
+              {
+                "id": "e1c76adc-f3a4-436c-bf9b-23f01bf9ac53",
+                "name": "1¼ lb",
+                "price": 3600,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e6937507-3bf1-4947-a61d-db10c57dd98b",
+                "name": "1½ lb",
+                "price": 4300,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "f1b7b526-9ee8-4a05-a507-1f8a7ca04775",
+                "name": "2 lb",
+                "price": 5900,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.831Z",
+            "categoryId": "7b579e3f-ed8d-472e-8aa8-c3d343801268",
+            "description": "Steamed in seawater, by the pound.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "a494b820-2298-4440-829d-879faa97619c",
+            "name": "Grilled halibut",
+            "image": "photos/halibut.jpg",
+            "price": 3800,
+            "visible": true,
+            "groupIds": [
+              "14d26ba2-e6d1-45ff-85bf-89ac7d8661af",
+              "1f968305-d5db-46ff-9a53-462b4d47437f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.836Z",
+            "categoryId": "7b579e3f-ed8d-472e-8aa8-c3d343801268",
+            "description": "A thick center cut, grilled on the skin.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "15f93760-a071-49d0-bf25-e45dbf79d053",
+            "name": "Grilled swordfish",
+            "image": "photos/swordfish.jpg",
+            "price": 3400,
+            "visible": true,
+            "groupIds": [
+              "14d26ba2-e6d1-45ff-85bf-89ac7d8661af",
+              "1f968305-d5db-46ff-9a53-462b4d47437f"
+            ],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "mustard",
+                "level": "may_contain"
+              },
+              {
+                "code": "sulphites",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.841Z",
+            "categoryId": "7b579e3f-ed8d-472e-8aa8-c3d343801268",
+            "description": "An inch and a half thick, seared hard over the coals.",
+            "dietaryTags": [],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.727Z",
+        "description": "Off the grill or out of the steamer, with two sides."
+      },
+      {
+        "id": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+        "name": "Sides",
+        "items": [
+          {
+            "id": "8ddeaa36-16d4-4aa4-8733-8b0182884b05",
+            "name": "Corn on the cob",
+            "image": null,
+            "price": 600,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.846Z",
+            "categoryId": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+            "description": "Two ears, butter and salt.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c85ce70a-4220-451e-9e3f-da71c8639026",
+            "name": "Fries",
+            "image": null,
+            "price": null,
+            "visible": true,
+            "groupIds": [],
+            "variants": [
+              {
+                "id": "0057a0e3-5e50-4aaf-88f6-4e5a831118c7",
+                "name": "Regular",
+                "price": 500,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "e13456af-6c43-4edc-8d79-708049e6630b",
+                "name": "Large",
+                "price": 800,
+                "available": true,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "may_contain"
+              },
+              {
+                "code": "crustaceans",
+                "level": "may_contain"
+              },
+              {
+                "code": "eggs",
+                "level": "may_contain"
+              },
+              {
+                "code": "fish",
+                "level": "may_contain"
+              },
+              {
+                "code": "milk",
+                "level": "may_contain"
+              },
+              {
+                "code": "molluscs",
+                "level": "may_contain"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.850Z",
+            "categoryId": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+            "description": "Skin on, sea salt. From the same fryer as the fish.",
+            "dietaryTags": [],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "88010fa8-269c-416f-a40d-76ed73cd0cd0",
+            "name": "Coleslaw",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "mustard",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.856Z",
+            "categoryId": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+            "description": "Cabbage, carrot, cider vinegar and a little mayo.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "0fe6d8d3-1c14-4cae-9a48-962af46befaa",
+            "name": "New potatoes",
+            "image": null,
+            "price": 600,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.860Z",
+            "categoryId": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+            "description": "Boiled in salted water, with butter and dill.",
+            "dietaryTags": [
+              "vegetarian",
+              "gluten_free"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "bd5dbb6a-8c20-4dc4-ad14-5d623341e679",
+            "name": "Skillet cornbread",
+            "image": null,
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.864Z",
+            "categoryId": "18b41b20-4692-4762-a46e-1f0ad83c2621",
+            "description": "One warm wedge with honey butter.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": null,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.731Z",
+        "description": ""
+      },
+      {
+        "id": "0b2c2f95-95dc-42d6-b162-a68cf5f1e80f",
+        "name": "Pie",
+        "items": [
+          {
+            "id": "8168ef42-27ac-4d44-aa22-e0369c02f82b",
+            "name": "Blueberry pie",
+            "image": "photos/pie.jpg",
+            "price": null,
+            "visible": true,
+            "groupIds": [
+              "3b26d39f-dad5-4023-9a06-5ff65501fb3a"
+            ],
+            "variants": [
+              {
+                "id": "422a10a8-a30b-4ae9-beb7-b4a4b61fb4d2",
+                "name": "Slice",
+                "price": 850,
+                "available": true,
+                "availableAgainAt": null
+              },
+              {
+                "id": "8c1d4bdd-e605-4442-8ce8-ceefbd120434",
+                "name": "Whole pie",
+                "price": 3900,
+                "available": false,
+                "availableAgainAt": null
+              }
+            ],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.869Z",
+            "categoryId": "0b2c2f95-95dc-42d6-b162-a68cf5f1e80f",
+            "description": "Small wild blueberries, a butter crust, not much sugar.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 6,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "bdca1bac-119f-4452-9548-2fbfd4275127",
+            "name": "Whoopie pie",
+            "image": null,
+            "price": 550,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [
+              {
+                "code": "gluten",
+                "level": "contains"
+              },
+              {
+                "code": "eggs",
+                "level": "contains"
+              },
+              {
+                "code": "milk",
+                "level": "contains"
+              }
+            ],
+            "available": false,
+            "updatedAt": "2026-12-22T17:10:57.921Z",
+            "categoryId": "0b2c2f95-95dc-42d6-b162-a68cf5f1e80f",
+            "description": "Two soft chocolate cakes with marshmallow cream between them.",
+            "dietaryTags": [
+              "vegetarian"
+            ],
+            "maxQuantity": 12,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.734Z",
+        "description": ""
+      },
+      {
+        "id": "c86e59de-8775-4608-a93b-8e6602f2bb0d",
+        "name": "Drinks",
+        "items": [
+          {
+            "id": "76dda57a-8954-4beb-96b6-95da396d258d",
+            "name": "Blueberry lemonade",
+            "image": "photos/lemonade.jpg",
+            "price": 550,
+            "visible": true,
+            "groupIds": [
+              "ae9dee73-01bb-430f-a8a9-e7edf1142683"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.878Z",
+            "categoryId": "c86e59de-8775-4608-a93b-8e6602f2bb0d",
+            "description": "Lemons, wild blueberries, cane sugar.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "c117a051-5642-4ae0-96c8-84cbf9494e8d",
+            "name": "Iced tea",
+            "image": null,
+            "price": 400,
+            "visible": true,
+            "groupIds": [
+              "ae9dee73-01bb-430f-a8a9-e7edf1142683"
+            ],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.883Z",
+            "categoryId": "c86e59de-8775-4608-a93b-8e6602f2bb0d",
+            "description": "Black tea, unsweetened, with lemon.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "7d778024-68dd-4840-a99e-de28b35901dc",
+            "name": "Root beer",
+            "image": null,
+            "price": 450,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.887Z",
+            "categoryId": "c86e59de-8775-4608-a93b-8e6602f2bb0d",
+            "description": "In the bottle.",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          },
+          {
+            "id": "81f416dc-dc28-4152-9ee2-d1b044625837",
+            "name": "Sparkling water",
+            "image": null,
+            "price": 350,
+            "visible": true,
+            "groupIds": [],
+            "variants": [],
+            "allergens": [],
+            "available": true,
+            "updatedAt": "2026-12-22T17:10:57.891Z",
+            "categoryId": "c86e59de-8775-4608-a93b-8e6602f2bb0d",
+            "description": "",
+            "dietaryTags": [
+              "vegan",
+              "gluten_free"
+            ],
+            "maxQuantity": 8,
+            "allergenInfo": "provided",
+            "availableAgainAt": null,
+            "allowInstructions": true
+          }
+        ],
+        "visible": true,
+        "windows": [],
+        "updatedAt": "2026-12-22T17:10:57.737Z",
+        "description": ""
+      }
+    ],
+    "dietaryTags": [
+      {
+        "code": "vegetarian",
+        "label": "Vegetarian",
+        "usedBy": 6,
+        "builtin": true
+      },
+      {
+        "code": "vegan",
+        "label": "Vegan",
+        "usedBy": 4,
+        "builtin": true
+      },
+      {
+        "code": "gluten_free",
+        "label": "Gluten-free",
+        "usedBy": 11,
+        "builtin": true
+      },
+      {
+        "code": "dairy_free",
+        "label": "Dairy-free",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "halal",
+        "label": "Halal",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "kosher",
+        "label": "Kosher",
+        "usedBy": 0,
+        "builtin": true
+      },
+      {
+        "code": "spicy",
+        "label": "Spicy",
+        "usedBy": 0,
+        "builtin": true
+      }
+    ],
+    "nextOpening": "2026-12-23T05:00:00.000Z",
+    "modifierGroups": [
+      {
+        "id": "d1feb066-afcd-471e-857d-ab8a8de2ae71",
+        "max": 2,
+        "min": 0,
+        "name": "Add to the platter",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "c9b3c4c2-757a-495e-97b4-3546477c2298",
+            "name": "Chilled half lobster",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1900,
+            "availableAgainAt": null
+          },
+          {
+            "id": "ab37ce7d-0359-4dfc-a603-54e9580595b4",
+            "name": "Six more shrimp",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 1500,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.654Z",
+        "description": ""
+      },
+      {
+        "id": "3f59fd27-ef18-443e-a889-6de2fafef0ab",
+        "max": 2,
+        "min": 0,
+        "name": "Alongside",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "88d31371-ff89-41f5-bf46-df67e1ce1fe1",
+            "name": "Oyster crackers",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1971e81d-7e13-4bf4-95ff-e4b4bb66fc68",
+            "name": "Skillet cornbread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 450,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7dd953ba-93c2-484b-82d0-227cd58c5663",
+            "name": "Extra drawn butter",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 150,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.658Z",
+        "description": ""
+      },
+      {
+        "id": "23d9e4c3-b93f-4f56-9da6-153d22c5917a",
+        "max": 1,
+        "min": 1,
+        "name": "Bun",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "b088eaee-c73d-4f2f-a6e5-aa967ff33a4b",
+            "name": "Toasted split-top",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "1d4ba366-c73b-453b-a40c-a232cce7824c",
+            "name": "Gluten-free bun",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "8cef18af-e8fb-4268-b6ee-a480b3f203de",
+            "name": "No bun, on lettuce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.667Z",
+        "description": ""
+      },
+      {
+        "id": "0f9078e2-0fe7-4334-920a-9d1097e99463",
+        "max": 1,
+        "min": 1,
+        "name": "Butter",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "3fcdb738-e75d-405c-9f8a-77d803b379c4",
+            "name": "Drawn butter",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "46729df4-a5b5-4c7a-b7ee-645fec1bb967",
+            "name": "Garlic & parsley butter",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f51715d4-10b6-46a4-8abf-5f7b4bd10b2c",
+            "name": "No butter, lemon only",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.690Z",
+        "description": ""
+      },
+      {
+        "id": "90c58f95-cb99-40e7-b951-269101af51c6",
+        "max": 1,
+        "min": 1,
+        "name": "Comes with",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "de882da0-976f-4080-b9ff-8d353de47277",
+            "name": "Kettle chips & a pickle",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2d234915-b086-402f-a7a4-23777fa5bc0b",
+            "name": "Fries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          },
+          {
+            "id": "9f94729c-edb1-4b32-85d4-4098787ecd98",
+            "name": "Coleslaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 200,
+            "availableAgainAt": null
+          },
+          {
+            "id": "18432110-6418-4a76-b328-3cc7c5269f12",
+            "name": "Cup of clam chowder",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 700,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.672Z",
+        "description": ""
+      },
+      {
+        "id": "14d26ba2-e6d1-45ff-85bf-89ac7d8661af",
+        "max": 1,
+        "min": 1,
+        "name": "Finished with",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "3366b505-7eda-48bb-a960-a3e918d8234c",
+            "name": "Brown butter & capers",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d2fd24b9-3b23-43f6-bc1a-148c5c84be44",
+            "name": "Olive oil & lemon",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "3345185c-4383-4859-8547-8884dd1b6784",
+            "name": "Green herb sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.694Z",
+        "description": ""
+      },
+      {
+        "id": "3b26d39f-dad5-4023-9a06-5ff65501fb3a",
+        "max": 2,
+        "min": 0,
+        "name": "How you like it",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "312a1a1a-bf5f-44ef-af61-f55103b006cf",
+            "name": "Warmed",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e040891a-e72d-4b8b-92fd-a9a73a12cbd1",
+            "name": "With vanilla ice cream",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 300,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.703Z",
+        "description": ""
+      },
+      {
+        "id": "ae9dee73-01bb-430f-a8a9-e7edf1142683",
+        "max": 1,
+        "min": 1,
+        "name": "Ice",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "12ad9bb6-79e0-4f43-bcd3-a9b7fb72f794",
+            "name": "Regular ice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "7dd2e832-69b6-4ab7-9466-cd78454d2cd3",
+            "name": "Light ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "747486b4-dec2-4cf7-b2bb-24649e98302f",
+            "name": "No ice",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.707Z",
+        "description": ""
+      },
+      {
+        "id": "389a26bc-ae6d-4ef9-9ee1-7879a400cc7e",
+        "max": 1,
+        "min": 1,
+        "name": "Opened or closed",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "b6e20d19-63e9-41a7-9f47-a516491f9b2f",
+            "name": "Opened, on ice",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "2ccc0743-966b-4c15-9319-aa849645cea9",
+            "name": "In the shell, to open at home",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.641Z",
+        "description": ""
+      },
+      {
+        "id": "5117babe-1caf-448b-a64e-5e9e4ef49f7c",
+        "max": 2,
+        "min": 0,
+        "name": "Sauces",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "dde6ac26-ca2a-4915-8d7d-ca1b858a38b6",
+            "name": "Tartar sauce",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f5d3b799-0ab7-4904-a445-ca85bd308087",
+            "name": "Cocktail sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e080ddb4-fb36-4c14-b20a-9a9cf0af9a3f",
+            "name": "Malt vinegar",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "f7296d0e-63eb-4cf2-9d3c-de126ab6065d",
+            "name": "Lemon aioli",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.681Z",
+        "description": "Up to two."
+      },
+      {
+        "id": "ab7cc702-9d2a-4237-aefc-8aabbec2b044",
+        "max": 1,
+        "min": 1,
+        "name": "Sides in the basket",
+        "usedBy": 4,
+        "options": [
+          {
+            "id": "12a66821-a29d-4a9a-8438-ec08f17be129",
+            "name": "Fries & coleslaw",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "886f65fd-8d79-4b51-a5e1-e9f9d60aa7c1",
+            "name": "Double fries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e765f1a4-4bb0-4719-b293-faf510bdcb12",
+            "name": "Double coleslaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.676Z",
+        "description": ""
+      },
+      {
+        "id": "1f424b01-12a8-4e21-86e7-060b29201af7",
+        "max": 1,
+        "min": 1,
+        "name": "The shell",
+        "usedBy": 1,
+        "options": [
+          {
+            "id": "01cc20f9-4283-4fe7-bce3-3aeea0aca189",
+            "name": "Whole, with a cracker and a bib",
+            "available": true,
+            "isDefault": true,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e9409b73-4ca3-4c5c-9031-94b1c8fbb42e",
+            "name": "Cracked for me",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.686Z",
+        "description": ""
+      },
+      {
+        "id": "1f968305-d5db-46ff-9a53-462b4d47437f",
+        "max": 2,
+        "min": 2,
+        "name": "Two sides",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "d336f717-00f1-44fe-b16a-f3c6cf2e8a31",
+            "name": "Corn on the cob",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "37e5bd94-88eb-4e2e-8754-b51eb02d5319",
+            "name": "New potatoes",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "5ed85882-d963-4a65-87fc-07364fb5c434",
+            "name": "Coleslaw",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4932d8c7-2d67-454c-b31b-d46275d848a8",
+            "name": "Fries",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "59f29d3a-33da-42e2-b860-2076c53fa6c9",
+            "name": "Skillet cornbread",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 100,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.699Z",
+        "description": "Two different sides, included."
+      },
+      {
+        "id": "104bddf5-5481-4490-a7af-c778c4404817",
+        "max": 1,
+        "min": 1,
+        "name": "Warm or cold",
+        "usedBy": 2,
+        "options": [
+          {
+            "id": "43bdf856-818c-4a72-b883-d0698c57dc54",
+            "name": "Warm, in drawn butter",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "4cad9faa-7036-45e4-a4b3-4ff17e0aaed5",
+            "name": "Cold, with a little mayo",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.663Z",
+        "description": ""
+      },
+      {
+        "id": "e5df5479-6520-41cc-b3a8-ba48e17e09bd",
+        "max": 3,
+        "min": 0,
+        "name": "With",
+        "usedBy": 3,
+        "options": [
+          {
+            "id": "017d6fca-754e-4be4-aed6-a773b115a23c",
+            "name": "Mignonette",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "d7120032-b8aa-43ed-ab8d-5fe4964ca627",
+            "name": "Cocktail sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "e56d532d-f77c-4531-a603-354cfde2de79",
+            "name": "Fresh horseradish",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          },
+          {
+            "id": "01e703ce-9f99-498a-990e-bbbb03342a7d",
+            "name": "Hot sauce",
+            "available": true,
+            "isDefault": false,
+            "priceDelta": 0,
+            "availableAgainAt": null
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.649Z",
+        "description": "Lemon comes with everything. Up to three."
+      }
+    ]
+  },
+  "settings": {
+    "businessName": "Sixfathom",
+    "phone": "+12075550163",
+    "email": "hello@sixfathom.example",
+    "addressLine1": "44 Tallow Wharf",
+    "addressLine2": null,
+    "locality": "Portland",
+    "region": "ME",
+    "postcode": "04101",
+    "countryCode": "US",
+    "currency": "USD",
+    "locale": "en-US",
+    "timeZone": "America/New_York",
+    "taxMode": "exclusive",
+    "taxRatePpm": 80000,
+    "taxLabel": "Sales tax",
+    "taxDeliveryFee": false,
+    "acceptanceMode": "manual",
+    "acceptanceExpiryMinutes": 10,
+    "emailRequired": true,
+    "pickupEnabled": true,
+    "pickupPrepMinutes": 25,
+    "pickupMinimum": 0,
+    "deliveryEnabled": true,
+    "deliveryPrepMinutes": 50,
+    "laterTodayEnabled": true,
+    "scheduledDaysAhead": 4,
+    "slotMinutes": 15,
+    "slotCapacity": null,
+    "maxLines": 30,
+    "maxQuantityPerLine": 50,
+    "maxItemsPerOrder": 200,
+    "maxOpenOrdersPerPhone": 3,
+    "ordersPerHourCap": 200,
+    "retentionDays": 90,
+    "trackingAccessDays": 7
+  },
+  "configuration": {
+    "hours": {
+      "opening": [
+        {
+          "opens": "11:30",
+          "closes": "20:30",
+          "weekday": 1
+        },
+        {
+          "opens": "11:30",
+          "closes": "20:30",
+          "weekday": 3
+        },
+        {
+          "opens": "11:30",
+          "closes": "20:30",
+          "weekday": 4
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:30",
+          "weekday": 5
+        },
+        {
+          "opens": "11:30",
+          "closes": "21:30",
+          "weekday": 6
+        },
+        {
+          "opens": "11:30",
+          "closes": "20:00",
+          "weekday": 7
+        }
+      ],
+      "ordering": [
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 1
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 2
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 3
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 4
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 5
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 6
+        },
+        {
+          "opens": "00:00",
+          "closes": "00:00",
+          "weekday": 7
+        }
+      ]
+    },
+    "closures": [],
+    "deliveryZones": [
+      {
+        "id": "ef8bf779-470c-451d-bbb3-27e26c80bb6f",
+        "fee": 399,
+        "name": "Old Port & East End",
+        "active": true,
+        "minimum": 2500,
+        "freeOver": 9000,
+        "postcodes": [],
+        "updatedAt": "2026-12-22T17:10:57.606Z"
+      },
+      {
+        "id": "5d1317f0-9f6b-4e25-ae23-b4962d5372b6",
+        "fee": 499,
+        "name": "West End & Libbytown",
+        "active": true,
+        "minimum": 3000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "04102"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.615Z"
+      },
+      {
+        "id": "2af2d1a4-a2e6-42fb-ad62-136305997f94",
+        "fee": 699,
+        "name": "South Portland",
+        "active": true,
+        "minimum": 4000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "04106"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.621Z"
+      },
+      {
+        "id": "3123279a-71e3-4713-ad7f-0486c7b56b82",
+        "fee": 999,
+        "name": "Falmouth",
+        "active": false,
+        "minimum": 6000,
+        "freeOver": null,
+        "postcodes": [
+          {
+            "match": "exact",
+            "postcode": "04105"
+          }
+        ],
+        "updatedAt": "2026-12-22T17:10:57.626Z"
+      }
+    ],
+    "paymentMethods": [
+      {
+        "code": "cash",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "card_in_person",
+        "kind": "offline",
+        "pickup": true,
+        "enabled": true,
+        "delivery": true,
+        "available": true
+      },
+      {
+        "code": "online",
+        "kind": "online",
+        "pickup": true,
+        "enabled": false,
+        "delivery": true,
+        "available": false
+      }
+    ]
+  }
+}

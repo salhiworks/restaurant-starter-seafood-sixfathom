@@ -1,0 +1,24 @@
+{
+  "items": {
+    "Oysters": "photos/oysters.jpg",
+    "Littleneck clams": "photos/littlenecks.jpg",
+    "Shrimp cocktail": "photos/shrimp-cocktail.jpg",
+    "The tide line": "photos/tide-line.jpg",
+    "Clam chowder": "photos/chowder.jpg",
+    "Lobster stew": "photos/lobster-stew.jpg",
+    "Steamers": "photos/steamers.jpg",
+    "Lobster roll": "photos/lobster-roll.jpg",
+    "Crab roll": "photos/crab-roll.jpg",
+    "Shrimp roll": "photos/shrimp-roll.jpg",
+    "Haddock sandwich": "photos/haddock-sandwich.jpg",
+    "Haddock & chips": "photos/haddock-chips.jpg",
+    "Whole-belly clams": "photos/belly-clams.jpg",
+    "Sea scallops": "photos/scallops.jpg",
+    "Fisherman’s platter": "photos/platter.jpg",
+    "Whole lobster": "photos/lobster.jpg",
+    "Grilled halibut": "photos/halibut.jpg",
+    "Grilled swordfish": "photos/swordfish.jpg",
+    "Blueberry pie": "photos/pie.jpg",
+    "Blueberry lemonade": "photos/lemonade.jpg"
+  }
+}
